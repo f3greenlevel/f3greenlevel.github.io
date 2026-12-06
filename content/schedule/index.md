@@ -44,6 +44,7 @@ Looking for a closer workout? Check out a surrounding Region:<br/><br/>
 _\*Launch time for runs may vary depending on pace. Intention is to be back at the Flag in time for COT._
 
 ### <a name="2ndf"></a>2nd F – Fellowship
+Feed the Vets, held the final Friday of each month at Durham VOA(221 Commons Blvd, Durham, NC 27704) 1130 - 1300 | Bring a dish and help support Veterans in need|
 Check Green Level Slack for ongoing Fellowship Functions & Events
 ### <a name="3rdf"></a>3rd F – Small Groups and Community Service
 
