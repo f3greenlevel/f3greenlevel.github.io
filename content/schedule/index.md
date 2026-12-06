@@ -45,7 +45,9 @@ _\*Launch time for runs may vary depending on pace. Intention is to be back at t
 
 ### <a name="2ndf"></a>2nd F – Fellowship
 Feed the Vets, held the final Friday of each month at Durham VOA(221 Commons Blvd, Durham, NC 27704) 1130 - 1300 | Bring a dish and help support Veterans in need|
+
 Check Green Level Slack for ongoing Fellowship Functions & Events
+
 ### <a name="3rdf"></a>3rd F – Small Groups and Community Service
 
 Tuesday  [Iron Sharpens Iron]  Bible Study   WebEx Link:(https://cisco.webex.com/cisco/j.php?MTID=mf5f4d2538f4a5dadb99653c27948d40f)
