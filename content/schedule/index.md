@@ -29,10 +29,9 @@ Looking for a closer workout? Check out a surrounding Region:<br/><br/>
 | DAY       | LOCATION                                                                   | TIME               | WORKOUT              | STYLE                                                                    |
 | --------- | -------------------------------------------------------------------------- | ------------------ | -------------------- | ------------------------------------------------------------------------ |
                                                             |
-| Monday    | [Carpenter Park](https://goo.gl/maps/bBTownUCbxrYkbXq5)                                | 0545 - 0630        | Winterfell & Measure Twice | Boot Camp + Occasional Pop Ups (Check Slack)                                                               |
+| Monday    | [Thomas Brooks Park]https://goo.gl/maps/rwpS6sp1aFQMwgFq7                    | 0545 - 0630        | Field of Dreams    | Boot Camp   |
 | Monday    | [Thomas Brooks Park](https://goo.gl/maps/rwpS6sp1aFQMwgFq7)                | 0545 - 0630        | The CruciBell       | Kettle Bells | 
 | Monday    | [McCrimmon Park](https://maps.app.goo.gl/LPjh9en8uMiYYggc9)           | 0715 - 0800        | Alpha            | Boot Camp                                                 |
-| Tuesday   | [Thomas Brooks Park](https://goo.gl/maps/rwpS6sp1aFQMwgFq7)                     | 0545 - 0630        | Field of Dreams | Boot Camp                                                                |
 | Tuesday   | [Carpenter Fire Station Park](https://maps.app.goo.gl/cRtzFzNsS95BiDHi9)                  | 0530 - 0615        | Epcot  | High Tempo Boot Camp                                                                |                                                                |
 | Wednesday | [McCrimmon Park](https://maps.app.goo.gl/LPjh9en8uMiYYggc9)           | 0545 - 0630        | Whereville            | Boot Camp                                                   |                                                                
 | Wednesday | [McCrimmon Park](https://maps.app.goo.gl/LPjh9en8uMiYYggc9)           | 0545 - 0630        | The Iron Furnace           | Kettle Bells |                                                                |
